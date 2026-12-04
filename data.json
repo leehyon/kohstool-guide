@@ -5724,5 +5724,27 @@
     ],
     "tldr": "在菜单栏后台自动记录应用、窗口、文件和网页的使用时长，数据默认保存在本机，支持导出与可选同步",
     "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202611/2026-11-27-trace.md"
+  },
+  {
+    "month": "202612",
+    "name": "cablepeek",
+    "url": "https://github.com/diegobruegger-prog/cablepeek",
+    "timestamp": 1796350337,
+    "tags": [
+      "USB-C",
+      "Menu Bar App",
+      "Hardware Diagnostics",
+      "Open Source",
+      "macOS Utility"
+    ],
+    "categories": [
+      "File Management",
+      "System & Automation"
+    ],
+    "Platform": [
+      "Mac"
+    ],
+    "tldr": "插入 USB-C 线缆、硬盘或充电器时，在屏幕边缘对应接口旁显示协商链路速度或充电功率，停留四秒，悬停可复看并弹出磁盘",
+    "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-04-cablepeek.md"
   }
 ]
