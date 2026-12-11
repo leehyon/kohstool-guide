@@ -5772,5 +5772,27 @@
     ],
     "tldr": "单文件 Rust 文档转换器，兼容 Pandoc 3.14，支持 56 种输入与 83 种输出格式，内置无需 TeX 的 PDF 引擎，并提供 RAG 分块、语义对比与 Lint 能力",
     "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-11-weavon.md"
+  },
+  {
+    "month": "202612",
+    "name": "ezNTFS",
+    "url": "https://github.com/ixiehao/ezNTFS",
+    "timestamp": 1796954261,
+    "tags": [
+      "NTFS",
+      "File Management",
+      "Open Source",
+      "macOS",
+      "Data Integrity"
+    ],
+    "categories": [
+      "File Management",
+      "System & Automation"
+    ],
+    "Platform": [
+      "Mac"
+    ],
+    "tldr": "开源免费的 macOS NTFS 读写工具，支持按盘自动挂载、复制校验和安全推出",
+    "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-11-ezntfs.md"
   }
 ]
