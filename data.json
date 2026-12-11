@@ -5794,5 +5794,28 @@
     ],
     "tldr": "开源免费的 macOS NTFS 读写工具，支持按盘自动挂载、复制校验和安全推出",
     "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-11-ezntfs.md"
+  },
+  {
+    "month": "202612",
+    "name": "noda",
+    "url": "https://github.com/woodti/noda",
+    "timestamp": 1796954311,
+    "tags": [
+      "Whiteboard",
+      "Diagramming",
+      "Mind Mapping",
+      "Local-first",
+      "Open Source"
+    ],
+    "categories": [
+      "Knowledge Management",
+      "Developer Tools",
+      "Media & Creativity"
+    ],
+    "Platform": [
+      "Mac"
+    ],
+    "tldr": "纯 Swift 原生 macOS 无限画布，可一键切换手绘与架构双风格，内置思维导图、可编辑表格、AI 生成与本地文件夹管理",
+    "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-11-noda.md"
   }
 ]

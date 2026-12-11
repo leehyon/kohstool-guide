@@ -1,5 +1,11 @@
 # 2026-12 Tool Guide Index
 
+(2026-12-11) [noda](2026-12-11-noda.md)
+- 纯 Swift 原生 macOS 无限画布，可一键切换手绘与架构双风格，内置思维导图、可编辑表格、AI 生成与本地文件夹管理
+- Tags: Whiteboard, Diagramming, Mind Mapping, Local-first, Open Source
+- Categories: Knowledge Management, Developer Tools, Media & Creativity
+- Platform: Mac
+
 (2026-12-11) [ezNTFS](2026-12-11-ezntfs.md)
 - 开源免费的 macOS NTFS 读写工具，支持按盘自动挂载、复制校验和安全推出
 - Tags: NTFS, File Management, Open Source, macOS, Data Integrity

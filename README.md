@@ -1,6 +1,7 @@
 # Tool Guide
 自动读取 [kohstool](https://github.com/leehyon/kohstool) 仓库中的工具链接，通过 Jina Reader 获取网页文本内容，再借助 AI 生成总结。
 
+- [noda](202612/2026-12-11-noda.md) - 纯 Swift 原生 macOS 无限画布，可一键切换手绘与架构双风格，内置思维导图、可编辑表格、AI 生成与本地文件夹管理
 - [ezNTFS](202612/2026-12-11-ezntfs.md) - 开源免费的 macOS NTFS 读写工具，支持按盘自动挂载、复制校验和安全推出
 - [weavon](202612/2026-12-11-weavon.md) - 单文件 Rust 文档转换器，兼容 Pandoc 3.14，支持 56 种输入与 83 种输出格式，内置无需 TeX 的 PDF 引擎，并提供 RAG 分块、语义对比与 Lint 能力
 - [cablepeek](202612/2026-12-04-cablepeek.md) - 插入 USB-C 线缆、硬盘或充电器时，在屏幕边缘对应接口旁显示协商链路速度或充电功率，停留四秒，悬停可复看并弹出磁盘
@@ -251,7 +252,7 @@
 
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (3 entries)
+- [2026-12](202612/monthly-index.md) (4 entries)
 - [2026-11](202611/monthly-index.md) (9 entries)
 - [2026-10](202610/monthly-index.md) (9 entries)
 - [2026-09](202609/monthly-index.md) (8 entries)
