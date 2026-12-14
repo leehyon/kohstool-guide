@@ -1,5 +1,11 @@
 # 2026-12 Tool Guide Index
 
+(2026-12-14) [apple-design-skill](2026-12-14-apple-design-skill.md)
+- 基于 Apple HIG 的 AI 设计审查技能，可检查 Flutter、React Native、Tauri、Electron 等跨平台界面，覆盖无障碍、图标、深色模式与 iPhone Duo 双屏
+- Tags: Design Review, Apple HIG, Agent Skill, Accessibility Audit, Open Source
+- Categories: Developer Tools, Media & Creativity
+- Platform: Mac, Windows, Linux
+
 (2026-12-14) [metrik](2026-12-14-metrik.md)
 - 统一查看本机多个 AI 编程 Agent 的剩余配额、重置倒计时与 Token 消耗，以桌面小组件或菜单栏面板常驻呈现，数据全部来自本地日志
 - Tags: Token Usage, Local-First, Desktop Widget, AI Agents, Open Source

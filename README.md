@@ -1,6 +1,7 @@
 # Tool Guide
 自动读取 [kohstool](https://github.com/leehyon/kohstool) 仓库中的工具链接，通过 Jina Reader 获取网页文本内容，再借助 AI 生成总结。
 
+- [apple-design-skill](202612/2026-12-14-apple-design-skill.md) - 基于 Apple HIG 的 AI 设计审查技能，可检查 Flutter、React Native、Tauri、Electron 等跨平台界面，覆盖无障碍、图标、深色模式与 iPhone Duo 双屏
 - [metrik](202612/2026-12-14-metrik.md) - 统一查看本机多个 AI 编程 Agent 的剩余配额、重置倒计时与 Token 消耗，以桌面小组件或菜单栏面板常驻呈现，数据全部来自本地日志
 - [dfdu](202612/2026-12-14-dfdu.md) - 在终端或桌面中快速浏览并清理磁盘占用，提供树状图、重复文件与安全删除建议
 - [noda](202612/2026-12-11-noda.md) - 纯 Swift 原生 macOS 无限画布，可一键切换手绘与架构双风格，内置思维导图、可编辑表格、AI 生成与本地文件夹管理
@@ -252,7 +253,7 @@
 
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (6 entries)
+- [2026-12](202612/monthly-index.md) (7 entries)
 - [2026-11](202611/monthly-index.md) (9 entries)
 - [2026-10](202610/monthly-index.md) (9 entries)
 - [2026-09](202609/monthly-index.md) (8 entries)
