@@ -1,5 +1,11 @@
 # 2026-12 Tool Guide Index
 
+(2026-12-14) [GreenVideo](2026-12-14-greenvideo.md)
+- 免费在线解析并下载多平台视频、音频与图片，支持 1000+ 站点，无需安装且不限次数
+- Tags: Video Downloader, Online Tool, Free, Multi-platform, No Registration
+- Categories: File Management, Media & Creativity
+- Platform: Web
+
 (2026-12-14) [apple-design-skill](2026-12-14-apple-design-skill.md)
 - 基于 Apple HIG 的 AI 设计审查技能，可检查 Flutter、React Native、Tauri、Electron 等跨平台界面，覆盖无障碍、图标、深色模式与 iPhone Duo 双屏
 - Tags: Design Review, Apple HIG, Agent Skill, Accessibility Audit, Open Source

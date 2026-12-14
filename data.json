@@ -5789,5 +5789,27 @@
     ],
     "tldr": "基于 Apple HIG 的 AI 设计审查技能，可检查 Flutter、React Native、Tauri、Electron 等跨平台界面，覆盖无障碍、图标、深色模式与 iPhone Duo 双屏",
     "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-14-apple-design-skill.md"
+  },
+  {
+    "month": "202612",
+    "name": "GreenVideo",
+    "url": "https://greenvideo.cc/en/",
+    "timestamp": 1797225201,
+    "tags": [
+      "Video Downloader",
+      "Online Tool",
+      "Free",
+      "Multi-platform",
+      "No Registration"
+    ],
+    "categories": [
+      "File Management",
+      "Media & Creativity"
+    ],
+    "Platform": [
+      "Web"
+    ],
+    "tldr": "免费在线解析并下载多平台视频、音频与图片，支持 1000+ 站点，无需安装且不限次数",
+    "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-14-greenvideo.md"
   }
 ]
