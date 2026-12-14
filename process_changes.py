@@ -1,4 +1,5 @@
 import argparse
+import hashlib
 import json
 import logging
 import os
@@ -7,7 +8,7 @@ import re
 import threading
 import time
 from html import unescape
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import datetime, timezone
 from functools import lru_cache, wraps
 from pathlib import Path
@@ -149,12 +150,14 @@ class ToolGuideEntry:
     tldr: str = ""
     # NOTE: Despite the name, this stores a full GitHub blob URL to the guide markdown file.
     guide_markdown: str = ""
+    # Set only when the default date/name filename collides with another guide.
+    guide_filename: str = ""
 
-    def identity(self) -> Tuple[str, str, int]:
-        return (self.month, self.name, self.timestamp)
+    def identity(self) -> Tuple[str, str, int, str]:
+        return (self.month, self.name, self.timestamp, self.url)
 
     def to_dict(self) -> dict:
-        return {
+        payload = {
             "month": self.month,
             "name": self.name,
             "url": self.url,
@@ -165,6 +168,9 @@ class ToolGuideEntry:
             "tldr": self.tldr,
             "guide_markdown": self.guide_markdown,
         }
+        if self.guide_filename:
+            payload["guide_filename"] = self.guide_filename
+        return payload
 
     @staticmethod
     def from_dict(payload: dict) -> "ToolGuideEntry":
@@ -181,6 +187,7 @@ class ToolGuideEntry:
             platform=payload.get("Platform") or payload.get("platform") or [],
             tldr=(payload.get("tldr") or "").strip(),
             guide_markdown=guide_markdown,
+            guide_filename=payload.get("guide_filename") or "",
         )
 
 
@@ -433,6 +440,7 @@ def build_guide_markdown_blob_url(entry: ToolGuideEntry) -> str:
         timestamp=entry.timestamp,
         month=entry.month,
         in_readme_md=True,
+        guide_filename=entry.guide_filename,
     ).as_posix()
 
     repo_slug = _get_guide_repo_slug()
@@ -486,6 +494,7 @@ def _hydrate_entry_cached_fields_from_file(
         timestamp=entry.timestamp,
         month=entry.month,
         in_readme_md=False,
+        guide_filename=entry.guide_filename,
     )
     if not guide_path.exists():
         return False
@@ -874,7 +883,8 @@ def find_broken_entries(
     broken: List[ToolGuideEntry] = []
     for entry in entries:
         guide_path = get_guide_file_path(
-            name=entry.name, timestamp=entry.timestamp, month=entry.month
+            name=entry.name, timestamp=entry.timestamp, month=entry.month,
+            guide_filename=entry.guide_filename,
         )
         size = guide_path.stat().st_size if guide_path.exists() else 0
         if size < min_bytes:
@@ -888,23 +898,15 @@ def find_broken_entries(
     return broken
 
 
-def retry_entry(entry: "ToolGuideEntry") -> None:
-    """Re-fetch and re-generate the guide for an existing entry in place.
-
-    Mutates `entry` (tldr / tags / categories / platform / guide_markdown)
-    and overwrites its guide markdown file on disk. Keeps the original
-    month / name / timestamp so external ordering and stable URLs are
-    preserved.
-
-    Raises if the Jina fetch fails — caller is expected to log and skip
-    rather than overwrite with partial data.
-    """
+def retry_entry(entry: "ToolGuideEntry") -> IngestionResult:
+    """Re-fetch an existing guide without writing until the retry batch succeeds."""
     page_text = get_text_content(entry.url)
     guide = generate_tool_guide_with_options(
         entry.name, entry.url, page_text, heuristic=False
     )
     guide_path = get_guide_file_path(
-        name=entry.name, timestamp=entry.timestamp, month=entry.month
+        name=entry.name, timestamp=entry.timestamp, month=entry.month,
+        guide_filename=entry.guide_filename,
     )
     markdown = build_guide_markdown(
         name=entry.name,
@@ -918,14 +920,15 @@ def retry_entry(entry: "ToolGuideEntry") -> None:
         tags=normalize_tags(guide.tags, max_count=5),
         platform=normalize_platforms(guide.platform),
     )
-    write_text_file(guide_path, markdown, dry_run=False)
-
-    entry.tags = normalize_tags(guide.tags, max_count=5)
-    entry.categories = normalize_categories(guide.categories, max_count=3)
-    entry.platform = normalize_platforms(guide.platform)
-    entry.tldr = (guide.tldr or "").strip()
-    entry.guide_markdown = build_guide_markdown_blob_url(entry)
-    logging.info("Retried %s -> %s (%dB)", entry.name, guide_path, len(markdown))
+    updated = replace(
+        entry,
+        tags=normalize_tags(guide.tags, max_count=5),
+        categories=normalize_categories(guide.categories, max_count=3),
+        platform=normalize_platforms(guide.platform),
+        tldr=(guide.tldr or "").strip(),
+    )
+    updated.guide_markdown = build_guide_markdown_blob_url(updated)
+    return IngestionResult(updated, markdown, guide_path, updated.tldr)
 
 
 def get_guide_file_path(
@@ -933,15 +936,24 @@ def get_guide_file_path(
     timestamp: int,
     month: Optional[str] = None,
     in_readme_md: bool = False,
+    guide_filename: str = "",
 ) -> Path:
     date_str = datetime.fromtimestamp(timestamp, tz=timezone.utc).strftime("%Y-%m-%d")
-    guide_filename = f"{date_str}-{slugify(name)}.md"
+    if guide_filename and (
+        not isinstance(guide_filename, str)
+        or "/" in guide_filename
+        or "\\" in guide_filename
+        or not guide_filename.endswith(".md")
+        or guide_filename in (".", "..")
+    ):
+        raise ValueError(f"Invalid guide filename: {guide_filename!r}")
+    guide_filename = guide_filename or f"{date_str}-{slugify(name)}.md"
     if month is None:
         month = datetime.fromtimestamp(timestamp, tz=timezone.utc).strftime("%Y%m")
 
     if in_readme_md:
         root = Path(month)
-        guide_filename = f"{date_str}-{quote(slugify(name))}.md"
+        guide_filename = quote(guide_filename)
     else:
         root = SUMMARY_ROOT / month
 
@@ -1346,7 +1358,7 @@ def render_entry_lines(entry: ToolGuideEntry, link: str, tldr: str) -> List[str]
 def build_monthly_index_markdown(
     month: str,
     entries: List[ToolGuideEntry],
-    tldr_lookup: Dict[Tuple[str, str, int], str],
+    tldr_lookup: Dict[Tuple[str, str, int, str], str],
 ) -> str:
     lines: List[str] = [f"# {format_month(month)} Tool Guide Index", ""]
     for entry in entries:
@@ -1355,6 +1367,7 @@ def build_monthly_index_markdown(
             timestamp=entry.timestamp,
             month=entry.month,
             in_readme_md=True,
+            guide_filename=entry.guide_filename,
         ).name
         lines.extend(
             render_entry_lines(entry, link, tldr_lookup.get(entry.identity(), ""))
@@ -1377,7 +1390,7 @@ def _strip_name_prefix_from_tldr(tldr: str, name: str) -> str:
 def build_root_readme(
     entries: List[ToolGuideEntry],
     grouped: Dict[str, List[ToolGuideEntry]],
-    tldr_lookup: Dict[Tuple[str, str, int], str],
+    tldr_lookup: Dict[Tuple[str, str, int, str], str],
 ) -> str:
     prefix = (
         "# Tool Guide\n"
@@ -1394,6 +1407,7 @@ def build_root_readme(
                 timestamp=entry.timestamp,
                 month=entry.month,
                 in_readme_md=True,
+                guide_filename=entry.guide_filename,
             ).as_posix()
             tldr = _strip_name_prefix_from_tldr(
                 tldr_lookup.get(entry.identity(), ""),
@@ -1425,7 +1439,7 @@ def build_root_readme(
 
 def build_all_guide_md(
     entries: List[ToolGuideEntry],
-    tldr_lookup: Dict[Tuple[str, str, int], str],
+    tldr_lookup: Dict[Tuple[str, str, int, str], str],
 ) -> str:
     lines: List[str] = ["# All Guides", ""]
     for entry in sorted(entries, key=lambda e: e.timestamp, reverse=True):
@@ -1437,6 +1451,7 @@ def build_all_guide_md(
             timestamp=entry.timestamp,
             month=entry.month,
             in_readme_md=True,
+            guide_filename=entry.guide_filename,
         ).as_posix()
         lines.append(f"- ({date_str}) [{entry.name}]({guide_path})")
         tldr = tldr_lookup.get(entry.identity(), "").strip()
@@ -1463,10 +1478,10 @@ def group_entries_by_month(
 
 def collect_tldrs(
     entries: Iterable[ToolGuideEntry],
-    overrides: Optional[Dict[Tuple[str, str, int], str]] = None,
-) -> Dict[Tuple[str, str, int], str]:
+    overrides: Optional[Dict[Tuple[str, str, int, str], str]] = None,
+) -> Dict[Tuple[str, str, int, str], str]:
     overrides = overrides or {}
-    lookup: Dict[Tuple[str, str, int], str] = {}
+    lookup: Dict[Tuple[str, str, int, str], str] = {}
     for entry in entries:
         key = entry.identity()
         if key in overrides:
@@ -1480,6 +1495,7 @@ def collect_tldrs(
             timestamp=entry.timestamp,
             month=entry.month,
             in_readme_md=False,
+            guide_filename=entry.guide_filename,
         )
         lookup[key] = extract_tldr_from_markdown(str(guide_path))
     return lookup
@@ -1487,7 +1503,7 @@ def collect_tldrs(
 
 def write_monthly_indexes(
     grouped: Dict[str, List[ToolGuideEntry]],
-    tldr_lookup: Dict[Tuple[str, str, int], str],
+    tldr_lookup: Dict[Tuple[str, str, int, str], str],
     dry_run: bool = False,
 ) -> None:
     for month in sorted(grouped.keys(), reverse=True):
@@ -2195,6 +2211,35 @@ def find_next_tool_to_process(
     return None
 
 
+def assign_unique_guide_path(
+    result: IngestionResult, entries: Iterable[ToolGuideEntry]
+) -> None:
+    occupied = {
+        str(get_guide_file_path(
+            name=entry.name, timestamp=entry.timestamp, month=entry.month,
+            guide_filename=entry.guide_filename,
+        )).casefold()
+        for entry in entries
+    }
+    original = result.guide_path
+    if str(original).casefold() not in occupied and not original.exists():
+        return
+
+    suffix = hashlib.sha256(result.entry.url.encode("utf-8")).hexdigest()[:12]
+    attempt = 0
+    while True:
+        extra = f"-{attempt}" if attempt else ""
+        filename = f"{original.stem}-{suffix}{extra}{original.suffix}"
+        candidate = original.with_name(filename)
+        if str(candidate).casefold() not in occupied and not candidate.exists():
+            result.entry.guide_filename = filename
+            result.guide_path = candidate
+            result.entry.guide_markdown = build_guide_markdown_blob_url(result.entry)
+            logging.info("Guide filename collision; using %s", candidate)
+            return
+        attempt += 1
+
+
 def ingest_tool(
     name: str,
     url: str,
@@ -2313,6 +2358,7 @@ def process_tools(options: RunOptions) -> None:
             timestamp=entry.timestamp,
             month=entry.month,
             in_readme_md=False,
+            guide_filename=entry.guide_filename,
         )
         if guide_path.exists():
             if repair_guide_markdown_file(
@@ -2331,7 +2377,7 @@ def process_tools(options: RunOptions) -> None:
 
     processed_urls = [entry.url for entry in entries]
 
-    overrides: Dict[Tuple[str, str, int], str] = {}
+    overrides: Dict[Tuple[str, str, int, str], str] = {}
 
     tool_lines = read_tool_collection_lines(collection_readme_path)
     tool_pairs = extract_tool_links(tool_lines)
@@ -2368,31 +2414,36 @@ def process_tools(options: RunOptions) -> None:
         else:
             logging.info("Found %d broken entr%s.", len(broken),
                          "y" if len(broken) == 1 else "ies")
-            retried = 0
-            for entry in broken:
-                if retried >= max_new:
-                    logging.info("Reached --max-new=%d limit; stopping retry loop.", max_new)
-                    break
+            retried: List[Tuple[ToolGuideEntry, IngestionResult]] = []
+            failures = []
+            for entry in broken[:max_new]:
                 logging.info("Retrying %s (%s)...", entry.name, entry.url)
                 try:
-                    retry_entry(entry)
-                    overrides[entry.identity()] = entry.tldr
-                    new_guide_paths.append(get_guide_file_path(
-                        name=entry.name, timestamp=entry.timestamp, month=entry.month,
-                    ))
-                    retried += 1
+                    retried.append((entry, retry_entry(entry)))
                 except Exception as error:  # noqa: BLE001
-                    # Don't overwrite — keep the original (still-bad) data so
-                    # the user can investigate. Log loudly so the next run
-                    # has a clear trail.
+                    failures.append(entry.name)
                     logging.error(
-                        "Retry failed for %s; entry left unchanged. Error: %s",
+                        "Retry failed for %s: %s",
                         entry.name,
                         error,
                     )
+            if failures:
+                raise RuntimeError(
+                    f"Failed to retry {len(failures)} broken entries: "
+                    + ", ".join(failures)
+                )
+            for entry, result in retried:
+                write_text_file(result.guide_path, result.guide_markdown)
+                entry.tags = result.entry.tags
+                entry.categories = result.entry.categories
+                entry.platform = result.entry.platform
+                entry.tldr = result.entry.tldr
+                entry.guide_markdown = result.entry.guide_markdown
+                overrides[entry.identity()] = entry.tldr
+                new_guide_paths.append(result.guide_path)
             if retried:
-                logging.info("Retried %d broken entr%s.", retried,
-                             "y" if retried == 1 else "ies")
+                logging.info("Retried %d broken entr%s.", len(retried),
+                             "y" if len(retried) == 1 else "ies")
     elif requests is None:
         logging.warning(
             "requests dependency missing; cannot ingest new tools. Run with --backfill or install dependencies."
@@ -2423,6 +2474,7 @@ def process_tools(options: RunOptions) -> None:
                 raise RuntimeError(
                     f"Ingestion failed for {name} ({url}): {error}"
                 ) from error
+            assign_unique_guide_path(ingestion_result, entries)
             entries.append(ingestion_result.entry)
             processed_urls.append(ingestion_result.entry.url)
             processed_count += 1
@@ -2523,7 +2575,7 @@ def parse_args() -> argparse.Namespace:
         "--max-new",
         type=int,
         default=1,
-        help="Process up to N new tools in a single run (default: 1).",
+        help="Process up to N new tools or attempt up to N broken entries (default: 1).",
     )
     parser.add_argument(
         "--heuristic",
