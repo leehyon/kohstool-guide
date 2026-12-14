@@ -1,5 +1,11 @@
 # 2026-12 Tool Guide Index
 
+(2026-12-14) [metrik](2026-12-14-metrik.md)
+- 统一查看本机多个 AI 编程 Agent 的剩余配额、重置倒计时与 Token 消耗，以桌面小组件或菜单栏面板常驻呈现，数据全部来自本地日志
+- Tags: Token Usage, Local-First, Desktop Widget, AI Agents, Open Source
+- Categories: Developer Tools, System & Automation, Data & Analytics
+- Platform: Mac, Windows, Linux
+
 (2026-12-14) [dfdu](2026-12-14-dfdu.md)
 - 在终端或桌面中快速浏览并清理磁盘占用，提供树状图、重复文件与安全删除建议
 - Tags: Disk Usage, Terminal UI, Disk Cleanup, Treemap, Rust
