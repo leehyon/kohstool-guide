@@ -1,5 +1,11 @@
 # 2026-12 Tool Guide Index
 
+(2026-12-14) [dfdu](2026-12-14-dfdu.md)
+- 在终端或桌面中快速浏览并清理磁盘占用，提供树状图、重复文件与安全删除建议
+- Tags: Disk Usage, Terminal UI, Disk Cleanup, Treemap, Rust
+- Categories: Developer Tools, File Management, System & Automation
+- Platform: Mac, Windows, Linux
+
 (2026-12-11) [noda](2026-12-11-noda.md)
 - 纯 Swift 原生 macOS 无限画布，可一键切换手绘与架构双风格，内置思维导图、可编辑表格、AI 生成与本地文件夹管理
 - Tags: Whiteboard, Diagramming, Mind Mapping, Local-first, Open Source
