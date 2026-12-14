@@ -1950,35 +1950,6 @@
   },
   {
     "month": "202604",
-    "name": "CoPaw",
-    "url": "https://copaw.agentscope.io/",
-    "timestamp": 1775021897,
-    "tags": [
-      "AI Assistant",
-      "Multi-Agent",
-      "Privacy-Focused",
-      "Cross-Platform",
-      "Open Source"
-    ],
-    "categories": [
-      "Developer Tools",
-      "System & Automation",
-      "Communication"
-    ],
-    "Platform": [
-      "Mac",
-      "Windows",
-      "Linux",
-      "iOS",
-      "Android",
-      "Web",
-      "Browser Extension"
-    ],
-    "tldr": "一个可本地部署的 AI 助手工作台，支持多平台接入与能力扩展",
-    "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202604/2026-04-01-copaw.md"
-  },
-  {
-    "month": "202604",
     "name": "oxideterm",
     "url": "https://github.com/AnalyseDeCircuit/oxideterm",
     "timestamp": 1775194202,
@@ -5794,31 +5765,6 @@
     ],
     "tldr": "在终端或桌面中快速浏览并清理磁盘占用，提供树状图、重复文件与安全删除建议",
     "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-14-dfdu.md"
-  },
-  {
-    "month": "202612",
-    "name": "metrik",
-    "url": "https://github.com/keros68/metrik",
-    "timestamp": 1797222346,
-    "tags": [
-      "Token Usage",
-      "Local-First",
-      "Desktop Widget",
-      "AI Agents",
-      "Open Source"
-    ],
-    "categories": [
-      "Developer Tools",
-      "System & Automation",
-      "Data & Analytics"
-    ],
-    "Platform": [
-      "Mac",
-      "Windows",
-      "Linux"
-    ],
-    "tldr": "统一查看本机多个 AI 编程 Agent 的剩余配额、重置倒计时与 Token 消耗，以桌面小组件或菜单栏面板常驻呈现，数据全部来自本地日志",
-    "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-14-metrik.md"
   },
   {
     "month": "202612",

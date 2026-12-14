@@ -2,7 +2,6 @@
 自动读取 [kohstool](https://github.com/leehyon/kohstool) 仓库中的工具链接，通过 Jina Reader 获取网页文本内容，再借助 AI 生成总结。
 
 - [apple-design-skill](202612/2026-12-14-apple-design-skill.md) - 基于 Apple HIG 的 AI 设计审查技能，可检查 Flutter、React Native、Tauri、Electron 等跨平台界面，覆盖无障碍、图标、深色模式与 iPhone Duo 双屏
-- [metrik](202612/2026-12-14-metrik.md) - 统一查看本机多个 AI 编程 Agent 的剩余配额、重置倒计时与 Token 消耗，以桌面小组件或菜单栏面板常驻呈现，数据全部来自本地日志
 - [dfdu](202612/2026-12-14-dfdu.md) - 在终端或桌面中快速浏览并清理磁盘占用，提供树状图、重复文件与安全删除建议
 - [noda](202612/2026-12-11-noda.md) - 纯 Swift 原生 macOS 无限画布，可一键切换手绘与架构双风格，内置思维导图、可编辑表格、AI 生成与本地文件夹管理
 - [ezNTFS](202612/2026-12-11-ezntfs.md) - 开源免费的 macOS NTFS 读写工具，支持按盘自动挂载、复制校验和安全推出
@@ -167,7 +166,6 @@
 - [openilink-hub](202604/2026-04-03-openilink-hub.md) - 开源微信 Bot 管理平台，支持多平台集成与应用市场扩展
 - [Rename.Tools](202604/2026-04-03-rename.tools.md) - 一款免费快速的在线批量文件重命名工具，注重隐私安全
 - [oxideterm](202604/2026-04-03-oxideterm.md) - 全功能终端工作空间，集成本地终端、SSH、SFTP、远程 IDE、AI 助手和文件管理器
-- [CoPaw](202604/2026-04-01-copaw.md) - 一个可本地部署的 AI 助手工作台，支持多平台接入与能力扩展
 - [OpenSpec](202603/2026-03-31-openspec.md) - 一个轻量级的规范驱动框架，帮助开发者管理软件规范并与AI辅助工具集成
 - [UX Pro Max](202603/2026-03-30-ux-pro-max.md) - 一款 AI 驱动的 UI UX 设计智能工具，提供设计风格、色彩搭配、字体配对等资源与代码生成
 - [beautiful-mermaid](202603/2026-03-30-beautiful-mermaid.md) - 一个 MIT 授权的 mermaid 图表渲染器，支持 SVG 和 ASCII 输出，具有 15 种内置主题，完全兼容 Shiki，零 DOM 依赖
