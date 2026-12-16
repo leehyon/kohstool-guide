@@ -1,5 +1,11 @@
 # 2026-12 Tool Guide Index
 
+(2026-12-16) [xleak](2026-12-16-xleak.md)
+- 在终端中快速查看与导出 Excel 电子表格的交互式 TUI 工具，支持全文搜索、公式显示、懒加载与 CSV/JSON 导出
+- Tags: Terminal UI, Spreadsheet Viewer, Rust, CLI, Open Source
+- Categories: Developer Tools, File Management, Data & Analytics
+- Platform: Mac, Windows, Linux, BSD, NetBSD, CLI
+
 (2026-12-14) [GreenVideo](2026-12-14-greenvideo.md)
 - 免费在线解析并下载多平台视频、音频与图片，支持 1000+ 站点，无需安装且不限次数
 - Tags: Video Downloader, Online Tool, Free, Multi-platform, No Registration

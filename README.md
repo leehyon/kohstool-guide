@@ -1,6 +1,7 @@
 # Tool Guide
 自动读取 [kohstool](https://github.com/leehyon/kohstool) 仓库中的工具链接，通过 Jina Reader 获取网页文本内容，再借助 AI 生成总结。
 
+- [xleak](202612/2026-12-16-xleak.md) - 在终端中快速查看与导出 Excel 电子表格的交互式 TUI 工具，支持全文搜索、公式显示、懒加载与 CSV/JSON 导出
 - [GreenVideo](202612/2026-12-14-greenvideo.md) - 免费在线解析并下载多平台视频、音频与图片，支持 1000+ 站点，无需安装且不限次数
 - [apple-design-skill](202612/2026-12-14-apple-design-skill.md) - 基于 Apple HIG 的 AI 设计审查技能，可检查 Flutter、React Native、Tauri、Electron 等跨平台界面，覆盖无障碍、图标、深色模式与 iPhone Duo 双屏
 - [dfdu](202612/2026-12-14-dfdu.md) - 在终端或桌面中快速浏览并清理磁盘占用，提供树状图、重复文件与安全删除建议
@@ -252,7 +253,7 @@
 
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (7 entries)
+- [2026-12](202612/monthly-index.md) (8 entries)
 - [2026-11](202611/monthly-index.md) (9 entries)
 - [2026-10](202610/monthly-index.md) (9 entries)
 - [2026-09](202609/monthly-index.md) (8 entries)

@@ -7739,5 +7739,42 @@
       "收藏喜欢的 MV、影视片段或知识类视频",
       "在手机浏览器中快速保存网页视频"
     ]
+  },
+  {
+    "month": "202612",
+    "name": "xleak",
+    "url": "https://github.com/bgreenwell/xleak",
+    "timestamp": 1797430277,
+    "tags": [
+      "Terminal UI",
+      "Spreadsheet Viewer",
+      "Rust",
+      "CLI",
+      "Open Source"
+    ],
+    "categories": [
+      "Developer Tools",
+      "File Management",
+      "Data & Analytics"
+    ],
+    "Platform": [
+      "Mac",
+      "Windows",
+      "Linux",
+      "BSD",
+      "NetBSD",
+      "CLI"
+    ],
+    "tldr": "在终端中快速查看与导出 Excel 电子表格的交互式 TUI 工具，支持全文搜索、公式显示、懒加载与 CSV/JSON 导出",
+    "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-16-xleak.md",
+    "scenarios": [
+      "在服务器或 SSH 远程环境中直接查看 .xlsx 报表，无需安装 Excel",
+      "快速预览大型表格文件并导出为 CSV 或 JSON 供后续处理",
+      "检索工作簿中所有单元格内容，定位特定数据或公式",
+      "从数据工作簿中抽取指定的命名 Excel 表格为结构化数据",
+      "以键盘操作浏览多工作表数据，比 GUI 打开更省时间",
+      "在自动化脚本或管道中输出无颜色、带控制分隔符的纯文本表格",
+      "为做数据分析前先快速检查数据结构与列对齐情况"
+    ]
   }
 ]
