@@ -52,7 +52,7 @@
 - 一款系统进程追踪工具，通过交互式终端界面展示进程的启动原因和依赖关系
 - Tags: Process Monitoring, System Diagnostics, CLI Tool, Cross-platform, Open Source
 - Categories: Developer Tools, System & Automation
-- Platform: Mac, Windows, Linux, FreeBSD
+- Platform: Mac, Windows, Linux
 
 (2026-03-26) [ai-goofish-monitor](2026-03-26-ai-goofish-monitor.md)
 - 基于 Playwright 和 AI 的闲鱼多任务实时监控工具，帮助用户从海量商品中找到心仪产品
@@ -118,7 +118,7 @@
 - 一个智能且用户友好的命令行 shell，适用于 Linux 和 macOS，提供友好的语法和自动建议功能
 - Tags: Command Line, Shell, Scripting, Terminal, Cross-platform
 - Categories: Developer Tools, System & Automation
-- Platform: Mac, Windows, Linux, BSD
+- Platform: Mac, Windows, Linux
 
 (2026-03-19) [ActivityWatch](2026-03-19-activitywatch.md)
 - 一款免费开源的时间追踪工具，自动记录你在设备上花费的时间，保护隐私且跨平台支持
@@ -188,7 +188,7 @@
 - 一个现代化的跨平台终端模拟器，支持高度可定制和丰富的功能集
 - Tags: Terminal Emulator, Cross-platform, Customizable, SSH Client, Lua Scripting
 - Categories: Developer Tools, System & Automation, Communication
-- Platform: Mac, Windows, Linux, FreeBSD, NetBSD
+- Platform: Mac, Windows, Linux
 
 (2026-03-18) [PDF Craft](2026-03-18-pdf-craft.md)
 - 一款扫描 PDF 转换工具，可将 PDF 转换为 EPUB、Markdown 等格式，支持数学公式识别和表格结构保留

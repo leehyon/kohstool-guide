@@ -3,7 +3,7 @@
 - Added: 2026-03-19 08:41:36
 - Tags: Command Line, Shell, Scripting, Terminal, Cross-platform
 - Categories: Developer Tools, System & Automation
-- Platform: Mac, Windows, Linux, BSD
+- Platform: Mac, Windows, Linux
 
 ## TL;DR
 一个智能且用户友好的命令行 shell，适用于 Linux 和 macOS，提供友好的语法和自动建议功能

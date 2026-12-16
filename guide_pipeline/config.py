@@ -98,10 +98,6 @@ PLATFORM_ALIASES: dict[str, str] = {
     "node.js": "Node.js",
     "nodejs": "Node.js",
     "node": "Node.js",
-    "bsd": "BSD",
-    "freebsd": "FreeBSD",
-    "openbsd": "OpenBSD",
-    "netbsd": "NetBSD",
 }
 
 # -- runtime -----------------------------------------------------------------
