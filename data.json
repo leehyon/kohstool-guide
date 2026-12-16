@@ -7776,5 +7776,70 @@
       "在自动化脚本或管道中输出无颜色、带控制分隔符的纯文本表格",
       "为做数据分析前先快速检查数据结构与列对齐情况"
     ]
+  },
+  {
+    "month": "202612",
+    "name": "anarlog",
+    "url": "https://github.com/fastrepl/anarlog",
+    "timestamp": 1797430949,
+    "tags": [
+      "Meeting Notes",
+      "Local-first",
+      "Open Source",
+      "Speech-to-Text",
+      "BYOK"
+    ],
+    "categories": [
+      "Knowledge Management",
+      "Media & Creativity",
+      "Security & Privacy"
+    ],
+    "Platform": [
+      "Mac",
+      "Windows",
+      "Linux",
+      "CLI"
+    ],
+    "tldr": "开源本地优先的会议 AI 记事本，直接采集设备音频、无需机器人入会，笔记存于本地 SQLite，支持自带密钥与本地模型",
+    "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-16-anarlog.md",
+    "scenarios": [
+      "远程会议（Zoom、Google Meet、Teams）中自动记录并生成摘要",
+      "客户访谈与用户调研录音的转录与要点整理",
+      "隐私敏感的董事会、法务或医疗沟通记录留存",
+      "离线环境下完成录音转写与会议纪要",
+      "将会议笔记导出为 Markdown 归档或二次编辑",
+      "通过 CLI 或 MCP 让 AI Agent 检索历史会议内容"
+    ]
+  },
+  {
+    "month": "202612",
+    "name": "MacOptimizer",
+    "url": "https://github.com/ddlmanus/MacOptimizer",
+    "timestamp": 1797430957,
+    "tags": [
+      "macOS",
+      "System Optimization",
+      "Disk Cleanup",
+      "App Uninstaller",
+      "Open Source"
+    ],
+    "categories": [
+      "File Management",
+      "System & Automation"
+    ],
+    "Platform": [
+      "Mac"
+    ],
+    "tldr": "面向 macOS 13+ 的开源系统优化工具，以 SwiftUI 构建八大模块：系统监控、应用卸载与残留清理、垃圾清理、启动项管理、大文件查找、废纸篓管理、深度清理与文件浏览",
+    "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-16-macoptimizer.md",
+    "scenarios": [
+      "卸载应用时一并清除偏好设置、缓存、容器、启动代理等残留文件",
+      "磁盘空间告急时扫描主目录，快速定位并删除大文件",
+      "清理系统缓存、浏览器缓存与日志，释放存储空间",
+      "在控制台实时查看 CPU、内存、磁盘占用并终止异常进程",
+      "管理开机启动项与一键释放内存，提升系统响应速度",
+      "扫描已卸载应用遗留的孤立文件并安全清理",
+      "浏览磁盘目录、显示隐藏文件，并从当前目录一键打开终端"
+    ]
   }
 ]

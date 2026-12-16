@@ -1,5 +1,17 @@
 # 2026-12 Tool Guide Index
 
+(2026-12-16) [MacOptimizer](2026-12-16-macoptimizer.md)
+- 面向 macOS 13+ 的开源系统优化工具，以 SwiftUI 构建八大模块：系统监控、应用卸载与残留清理、垃圾清理、启动项管理、大文件查找、废纸篓管理、深度清理与文件浏览
+- Tags: macOS, System Optimization, Disk Cleanup, App Uninstaller, Open Source
+- Categories: File Management, System & Automation
+- Platform: Mac
+
+(2026-12-16) [anarlog](2026-12-16-anarlog.md)
+- 开源本地优先的会议 AI 记事本，直接采集设备音频、无需机器人入会，笔记存于本地 SQLite，支持自带密钥与本地模型
+- Tags: Meeting Notes, Local-first, Open Source, Speech-to-Text, BYOK
+- Categories: Knowledge Management, Media & Creativity, Security & Privacy
+- Platform: Mac, Windows, Linux, CLI
+
 (2026-12-16) [xleak](2026-12-16-xleak.md)
 - 在终端中快速查看与导出 Excel 电子表格的交互式 TUI 工具，支持全文搜索、公式显示、懒加载与 CSV/JSON 导出
 - Tags: Terminal UI, Spreadsheet Viewer, Rust, CLI, Open Source
