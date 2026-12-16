@@ -366,6 +366,53 @@ class NormalizationTests(unittest.TestCase):
         )
 
 
+class GuideUrlTests(PipelineTestCase):
+    """The stored guide URL must survive a run without a git remote."""
+
+    def test_stored_url_survives_when_the_repo_slug_is_unknown(self):
+        entry = ToolGuideEntry(
+            month="202603", name="Helix", url="https://helix.test/",
+            timestamp=1773013808,
+            guide_filename="2026-03-05-helix.md",
+            guide_markdown=(
+                "https://github.com/leehyon/kohstool-guide/blob/main/"
+                "202603/2026-03-05-helix.md"
+            ),
+        )
+
+        # Outside a git checkout the repository cannot be identified.
+        with patch.object(store, "_get_guide_repo_slug", return_value=None):
+            changed = store.refresh_guide_markdown_url(entry)
+
+        self.assertFalse(changed)
+        self.assertEqual(
+            entry.guide_markdown,
+            "https://github.com/leehyon/kohstool-guide/blob/main/"
+            "202603/2026-03-05-helix.md",
+        )
+
+    def test_the_url_path_follows_a_renamed_guide_page(self):
+        entry = ToolGuideEntry(
+            month="202603", name="Deno Fresh", url="https://fresh.test/",
+            timestamp=1773889342,
+            guide_filename="2026-03-19-deno-fresh.md",
+            guide_markdown=(
+                "https://github.com/leehyon/kohstool-guide/blob/main/"
+                "202603/2026-03-19-fresh.md"
+            ),
+        )
+
+        with patch.object(store, "_get_guide_repo_slug", return_value=None):
+            changed = store.refresh_guide_markdown_url(entry)
+
+        self.assertTrue(changed)
+        self.assertEqual(
+            entry.guide_markdown,
+            "https://github.com/leehyon/kohstool-guide/blob/main/"
+            "202603/2026-03-19-deno-fresh.md",
+        )
+
+
 class CatalogueIncrementTests(PipelineTestCase):
     """The catalogue must only change when a tool actually changes."""
 

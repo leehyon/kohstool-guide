@@ -18,10 +18,10 @@ from guide_pipeline import config
 from guide_pipeline.markdown import rewrite_guide_name_in_markdown
 from guide_pipeline.normalize import canonicalize_tool_name
 from guide_pipeline.store import (
-    build_guide_markdown_blob_url,
     get_guide_file_path,
     guide_filename_for,
     load_entries,
+    refresh_guide_markdown_url,
     save_entries,
 )
 
@@ -78,7 +78,7 @@ def main() -> int:
     rewrite_guide_name_in_markdown(new_path, old_name=old_name, new_name=new_name)
 
     entry.name = new_name
-    entry.guide_markdown = build_guide_markdown_blob_url(entry)
+    refresh_guide_markdown_url(entry)
 
     save_entries(entries)
     print(f"renamed '{old_name}' -> '{new_name}'")

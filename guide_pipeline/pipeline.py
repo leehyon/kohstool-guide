@@ -35,6 +35,7 @@ from .sources import (
 )
 from .store import (
     build_guide_markdown_blob_url,
+    refresh_guide_markdown_url,
     get_guide_file_path,
     hydrate_entry_cached_fields_from_file,
     is_permanently_skipped,
@@ -156,7 +157,7 @@ def assign_unique_guide_path(
         if str(candidate).casefold() not in occupied and not candidate.exists():
             result.entry.guide_filename = filename
             result.guide_path = candidate
-            result.entry.guide_markdown = build_guide_markdown_blob_url(result.entry)
+            refresh_guide_markdown_url(result.entry)
             logging.info("Guide filename collision; using %s", candidate)
             return
         attempt += 1
@@ -237,7 +238,7 @@ def ingest_tool(
         platform=normalize_platforms(guide.platform),
     )
 
-    entry.guide_markdown = build_guide_markdown_blob_url(entry)
+    refresh_guide_markdown_url(entry)
     return IngestionResult(
         entry=entry, guide_markdown=markdown, guide_path=guide_path, tldr=guide.tldr
     )
@@ -273,7 +274,7 @@ def retry_entry(entry: ToolGuideEntry) -> IngestionResult:
         tldr=(guide.tldr or "").strip(),
         scenarios=list(guide.scenarios),
     )
-    updated.guide_markdown = build_guide_markdown_blob_url(updated)
+    refresh_guide_markdown_url(updated)
     return IngestionResult(updated, markdown, guide_path, updated.tldr)
 
 
@@ -483,9 +484,7 @@ def process_tools(options: RunOptions) -> None:
                 new_guide_paths.append(ingestion_result.guide_path)
 
             # Ensure cached fields reflect what was written.
-            ingestion_result.entry.guide_markdown = build_guide_markdown_blob_url(
-                ingestion_result.entry
-            )
+            refresh_guide_markdown_url(ingestion_result.entry)
             ingestion_result.entry.tldr = (ingestion_result.tldr or "").strip()
 
             overrides[ingestion_result.entry.identity()] = ingestion_result.tldr

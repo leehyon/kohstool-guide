@@ -160,7 +160,12 @@ def guide_path_from_url(url: str) -> Optional[Path]:
 
 
 def build_guide_markdown_blob_url(entry: ToolGuideEntry) -> str:
-    """Build the GitHub blob URL for the guide page of an entry."""
+    """Build the GitHub blob URL for the guide page of an entry.
+
+    Returns an empty string when the repository cannot be identified,
+    for instance outside a git checkout, so a caller never replaces a
+    stored URL with a bare relative path.
+    """
     rel_path = get_guide_file_path(
         name=entry.name,
         timestamp=entry.timestamp,
@@ -174,9 +179,45 @@ def build_guide_markdown_blob_url(entry: ToolGuideEntry) -> str:
         logging.warning(
             "Could not detect GitHub repo slug for guide; set GUIDE_GITHUB_REPO=owner/repo."
         )
-        return rel_path
+        return ""
     ref = _get_guide_repo_ref()
     return f"https://github.com/{repo_slug}/blob/{ref}/{rel_path}"
+
+
+def _replace_guide_path(url: str, rel_path: str) -> str:
+    """Return the given blob URL with its path replaced."""
+    match = re.match(r"^(https?://github\.com/[^/]+/[^/]+/blob/[^/]+)/.*$", url)
+    if not match:
+        return ""
+    return f"{match.group(1)}/{rel_path}"
+
+
+def refresh_guide_markdown_url(entry: ToolGuideEntry) -> bool:
+    """Point the entry at its guide page. Returns True when it changed.
+
+    When the repository cannot be identified the origin of the URL that
+    is already stored is reused, so a run outside a git checkout still
+    updates the path instead of downgrading the URL to a bare relative
+    path.
+    """
+    rel_path = get_guide_file_path(
+        name=entry.name,
+        timestamp=entry.timestamp,
+        month=entry.month,
+        in_readme_md=True,
+        guide_filename=entry.guide_filename,
+    ).as_posix()
+
+    repo_slug = _get_guide_repo_slug()
+    if repo_slug:
+        url = f"https://github.com/{repo_slug}/blob/{_get_guide_repo_ref()}/{rel_path}"
+    else:
+        url = _replace_guide_path(entry.guide_markdown or "", rel_path)
+
+    if not url or url == (entry.guide_markdown or ""):
+        return False
+    entry.guide_markdown = url
+    return True
 
 
 def normalize_guide_markdown_url(value: str) -> str:
@@ -306,9 +347,7 @@ def hydrate_entry_cached_fields_from_file(
 
     changed = False
 
-    link = build_guide_markdown_blob_url(entry)
-    if link and link != (entry.guide_markdown or ""):
-        entry.guide_markdown = link
+    if refresh_guide_markdown_url(entry):
         changed = True
 
     # TL;DR extraction is relatively expensive (file read + parsing). Only
