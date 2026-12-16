@@ -63,10 +63,6 @@ PLATFORM_CHOICES: list[str] = [
     "Docker",
     "CLI",
     "Node.js",
-    "BSD",
-    "FreeBSD",
-    "OpenBSD",
-    "NetBSD",
 ]
 
 PLATFORM_ALIASES: dict[str, str] = {

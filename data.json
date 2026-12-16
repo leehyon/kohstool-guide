@@ -7754,8 +7754,6 @@
       "Mac",
       "Windows",
       "Linux",
-      "BSD",
-      "NetBSD",
       "CLI"
     ],
     "tldr": "在终端中快速查看与导出 Excel 电子表格的交互式 TUI 工具，支持全文搜索、公式显示、懒加载与 CSV/JSON 导出",
