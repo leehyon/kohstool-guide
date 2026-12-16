@@ -3,7 +3,7 @@
 - Added: 2026-08-18 05:17:10
 - Tags: E-book Reader, AI Assistant, Cross-platform, Open Source, Note-taking
 - Categories: Knowledge Management, Reading & Information
-- Platform: iOS, macOS, Windows, Android
+- Platform: Mac, Windows, iOS, Android
 
 ## TL;DR
 一款为书虫打造的现代电子书阅读器，支持 EPUB/MOBI/AZW3 等多种格式，集成 AI 辅助阅读、笔记管理、阅读统计与跨平台同步，提供专注纯粹的阅读体验

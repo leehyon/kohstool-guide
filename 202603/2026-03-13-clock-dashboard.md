@@ -3,7 +3,7 @@
 - Added: 2026-03-13 05:42:29
 - Tags: Clock, Weather, Smart Home, PWA, Lunar Calendar
 - Categories: Reading & Information, System & Automation, Media & Creativity
-- Platform: Web, iOS, Android
+- Platform: iOS, Android, Web
 
 ## TL;DR
 一个简约的在线天气时钟看板，支持天气、农历、日历和智能家居控制

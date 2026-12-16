@@ -3,7 +3,7 @@
 - Added: 2026-04-17 02:29:47
 - Tags: Privacy-Focused, Data Conversion, Health Data, LLM Integration, Open Source
 - Categories: Developer Tools, Data & Analytics
-- Platform: Web, Mac, Linux, iOS, Android
+- Platform: Mac, Linux, iOS, Android, Web
 
 ## TL;DR
 将 Apple 健康数据导出为 LLM 可读的 Markdown 文件，无需上传服务器

@@ -1,4 +1,4 @@
-# fresh
+# Deno Fresh
 - URL: https://github.com/denoland/fresh
 - Added: 2026-03-19 03:00:21
 - Tags: Web Framework, TypeScript, Deno, Preact, Zero Runtime

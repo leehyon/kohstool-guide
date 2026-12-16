@@ -52,7 +52,7 @@
 - 将 Apple 健康数据导出为 LLM 可读的 Markdown 文件，无需上传服务器
 - Tags: Privacy-Focused, Data Conversion, Health Data, LLM Integration, Open Source
 - Categories: Developer Tools, Data & Analytics
-- Platform: Web, Mac, Linux, iOS, Android
+- Platform: Mac, Linux, iOS, Android, Web
 
 (2026-04-17) [OpenToggl](2026-04-17-opentoggl.md)
 - 一款开源自托管的时间追踪工具，兼容 Toggl API，无座位限制
@@ -76,13 +76,13 @@
 - 一个简化的命令行工具速查表，提供简洁实用的命令说明
 - Tags: Command Line, Documentation, Reference, Open Source, Developer Tool
 - Categories: Text Input & Writing, Developer Tools
-- Platform: Linux, Mac, Windows, iOS, Android, Web
+- Platform: Mac, Windows, Linux, iOS, Android, Web
 
 (2026-04-14) [navi](2026-04-14-navi.md)
 - 一个交互式命令行速查表工具，帮助用户快速查找和执行命令
 - Tags: Command-Line, Cheatsheets, Productivity, CLI, Developer Tool
 - Categories: Text Input & Writing, Developer Tools, System & Automation
-- Platform: Mac, Linux, Windows
+- Platform: Mac, Windows, Linux
 
 (2026-04-14) [llm_wiki](2026-04-14-llm_wiki.md)
 - 将文档自动转换为组织化、相互链接的知识库，支持多平台桌面应用
@@ -106,7 +106,7 @@
 - 一款资源监控工具，展示处理器、内存、磁盘、网络和进程的使用情况与统计信息
 - Tags: System Monitoring, Resource Usage, Terminal UI, Cross-platform, GPU Monitoring
 - Categories: Developer Tools, System & Automation
-- Platform: Linux, macOS, FreeBSD, NetBSD, OpenBSD
+- Platform: Mac, Linux, FreeBSD, OpenBSD, NetBSD
 
 (2026-04-08) [Compound Engineering](2026-04-08-compound-engineering.md)
 - 一种 AI 原生的工程哲学，通过计划、执行、审查和复合的循环，让每个工作单元使后续工作更容易

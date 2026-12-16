@@ -3,7 +3,7 @@
 - Added: 2026-03-19 08:28:48
 - Tags: Time Tracking, Open Source, Privacy First, Cross Platform, Productivity
 - Categories: Developer Tools, Data & Analytics
-- Platform: Windows, Mac, Linux, Android, Web, Browser Extension
+- Platform: Mac, Windows, Linux, Android, Web, Browser Extension
 
 ## TL;DR
 一款免费开源的时间追踪工具，自动记录你在设备上花费的时间，保护隐私且跨平台支持

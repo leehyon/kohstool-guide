@@ -2,3 +2,7 @@
 # validation step reads it to gate on freshly produced entries; it is
 # not a permanent artifact and should never be committed.
 .last_run.json
+
+# Python bytecode cache.
+__pycache__/
+*.py[cod]

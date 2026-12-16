@@ -28,13 +28,13 @@
 - 一个用于分析嵌入式 C/C++ 代码函数调用关系和堆栈使用情况的工具 帮助开发者理解代码结构并优化性能
 - Tags: Static Analysis, Embedded, Call Graph, Stack Usage
 - Categories: Developer Tools, Data & Analytics
-- Platform: Linux, Mac, Windows
+- Platform: Mac, Windows, Linux
 
 (2026-06-18) [RustDesk](2026-06-18-rustdesk.md)
 - 开源远程桌面软件，支持自托管服务器，提供安全可靠的远程访问和技术支持，数据完全由用户控制
 - Tags: Open-Source, Remote Desktop, Self-Hosted, Secure, Cross-platform
 - Categories: System & Automation, Security & Privacy
-- Platform: Windows, Mac, Linux, Android, Web
+- Platform: Mac, Windows, Linux, Android, Web
 
 (2026-06-17) [awesome-claude-code-toolkit](2026-06-17-awesome-claude-code-toolkit.md)
 - Claude Code 的终极资源集合，提供 176+ 插件、135 个代理、42 个命令、20 个钩子、15 条规则等，一站式发现与集成社区贡献的最佳 AI 编码工具
@@ -80,7 +80,7 @@
 - 磁盘分区与数据恢复工具，可恢复丢失的分区及删除的文件，支持多种文件系统
 - Tags: Data Recovery, Disk, Filesystem, TestDisk, PhotoRec
 - Categories: File Management, System & Automation
-- Platform: Windows, Linux, Mac
+- Platform: Mac, Windows, Linux
 
 (2026-06-12) [transmission](2026-06-12-transmission.md)
 - 跨平台的 BitTorrent 客户端，注重轻量、快速和低资源占用 支持加密、磁力链接、远程控制等功能
@@ -110,7 +110,7 @@
 - 高性能 CLI 代理，将常见开发命令输出压缩 60-90%，大幅降低 LLM 令牌消耗，单一 Rust 二进制文件零依赖
 - Tags: CLI Proxy, Token Optimization, Developer Tool, Rust, Open Source
 - Categories: Developer Tools
-- Platform: Mac, Linux, Windows
+- Platform: Mac, Windows, Linux
 
 (2026-06-03) [codegraph](2026-06-03-codegraph.md)
 - 为 AI 编程代理提供预索引的代码知识图谱，通过静态分析构建符号关系与调用图，实现即时问答，显著减少 token 消耗和工具调用次数

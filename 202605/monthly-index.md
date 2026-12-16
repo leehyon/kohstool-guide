@@ -45,7 +45,7 @@
 - 一个免费且可自托管的 Airtable 替代方案，提供强大的电子表格界面和数据库功能
 - Tags: Database, Spreadsheet, Self-hosted, No-code, Open Source
 - Categories: Developer Tools, File Management, Data & Analytics
-- Platform: Web, Mac, Windows, Linux
+- Platform: Mac, Windows, Linux, Web
 
 (2026-05-26) [Baserow](2026-05-26-baserow.md)
 - 一款开源的无代码数据库与应用程序构建工具，帮助团队组织数据、构建应用并自动化业务流程，同时保持对数据的完全控制
@@ -75,13 +75,13 @@
 - 一个终端复用器，允许用户在一个终端中轻松切换多个程序，可分离和重新连接会话
 - Tags: Terminal Multiplexer, Session Management, Remote Development, Command Line, Open Source
 - Categories: Developer Tools, System & Automation
-- Platform: Linux, Mac, Windows
+- Platform: Mac, Windows, Linux
 
 (2026-05-20) [ttyd](2026-05-20-ttyd.md)
 - 一个命令行工具，可通过 Web 实时分享终端会话
 - Tags: Terminal Sharing, Web-Based, Cross-Platform, Remote Access, Open Source
 - Categories: Developer Tools, System & Automation, Communication
-- Platform: Mac, Linux, Windows, Web, Docker
+- Platform: Mac, Windows, Linux, Web, Docker
 
 (2026-05-19) [guizang-ppt-skill](2026-05-19-guizang-ppt-skill.md)
 - 一个适配 Claude Code 等 Agent 环境的网页 PPT 技能，用于生成单文件 HTML 横向翻页 PPT、配图和多平台封面
@@ -141,7 +141,7 @@
 - 一款轻量级非破坏性 RAW 图像编辑器，具有 GPU 加速和现代化界面
 - Tags: RAW Editing, GPU Accelerated, Non-destructive, AI Masking, Cross-platform
 - Categories: Developer Tools, Media & Creativity
-- Platform: Windows, Mac, Linux, Android
+- Platform: Mac, Windows, Linux, Android
 
 (2026-05-11) [agency-agents](2026-05-11-agency-agents.md)
 - 一个完整的 AI 代理集合，提供各领域专家角色，帮助用户完成从开发到营销的各种任务
@@ -159,13 +159,13 @@
 - 一个用于从学术 PDF 文档中提取结构化数据的机器学习库
 - Tags: Machine Learning, PDF Processing, Text Mining, Academic Research, Natural Language Processing
 - Categories: Reading & Information, Developer Tools, Data & Analytics
-- Platform: Linux, Mac, Web
+- Platform: Mac, Linux, Web
 
 (2026-05-09) [marker](2026-05-09-marker.md)
 - Marker 是一个快速准确地将 PDF、图像等文档转换为 Markdown、JSON、HTML 等格式的工具
 - Tags: Document Conversion, PDF Processing, OCR, Markdown, Open Source
 - Categories: Text Input & Writing, Developer Tools, Data & Analytics
-- Platform: Linux, Windows, Mac, Web
+- Platform: Mac, Windows, Linux, Web
 
 (2026-05-09) [Docling](2026-05-09-docling.md)
 - Docling 是一款文档处理工具，支持多种格式解析与高级 PDF 理解，并能与生成式 AI 生态系统无缝集成

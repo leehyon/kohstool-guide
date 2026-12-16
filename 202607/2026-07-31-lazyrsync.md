@@ -3,7 +3,7 @@
 - Added: 2026-07-31 08:44:53
 - Tags: Backup, Sync, TUI, Rsync, Rust
 - Categories: File Management, System & Automation
-- Platform: Linux, Mac
+- Platform: Mac, Linux
 
 ## TL;DR
 一款基于 Rust 的 rsync 终端界面，提供可复用任务配置、执行前的 dry-run diff 以及实时进度，并支持通过 SSH 管理远程备份与同步

@@ -16,7 +16,7 @@
 - 基于 Rust 与 Tokio 的多协议下载管理器，支持 HTTP、FTP、BitTorrent、eD2K 及 HLS/DASH 流媒体，具备智能分段加速、浏览器扩展与 MCP AI 集成，本地优先、无广告
 - Tags: Download Manager, Open Source, Cross-Platform, Privacy-Focused, Browser Integration
 - Categories: Developer Tools, File Management, System & Automation
-- Platform: Windows, Mac, Linux, Android, Browser Extension
+- Platform: Mac, Windows, Linux, Android, Browser Extension
 
 (2026-07-31) [Linux-Router](2026-07-31-linux-router.md)
 - 将 Debian 或 Armbian 设备变成路由器，通过 Web 控制台查看系统状态、管理有线和 Wi-Fi、创建热点、查看客户端并执行维护
@@ -28,7 +28,7 @@
 - 一款基于 Rust 的 rsync 终端界面，提供可复用任务配置、执行前的 dry-run diff 以及实时进度，并支持通过 SSH 管理远程备份与同步
 - Tags: Backup, Sync, TUI, Rsync, Rust
 - Categories: File Management, System & Automation
-- Platform: Linux, Mac
+- Platform: Mac, Linux
 
 (2026-07-31) [bento](2026-07-31-bento.md)
 - 本地优先的演示文稿工具，将文档、编辑器与播放器打包进一个 HTML 文件；支持 AI 直接读写 JSON、实时加密协作与离线使用，无需账号和云端
@@ -127,7 +127,7 @@
 - 轻量级开源 Logitech HID++ 鼠标按键重映射工具，完全本地运行，无需账号或遥测，支持 Windows、macOS 及 Linux 平台
 - Tags: Mouse Remapping, Open Source, Cross-platform, HID++, Privacy
 - Categories: System & Automation, Security & Privacy
-- Platform: Windows, macOS, Linux
+- Platform: Mac, Windows, Linux
 
 (2026-07-17) [Herdr](2026-07-17-herdr.md)
 - 一个运行在终端中的 Agent 多路复用器，支持持久会话、远程 SSH 附加和实时状态查看，兼容任何编码 Agent，并能从手机操控
@@ -186,7 +186,7 @@
 - 一个专注于 Edge 浏览器自动化与效率提升的轻量工具
 - Tags: Edge, Automation, Scripting, Browser Extension
 - Categories: Text Input & Writing, System & Automation
-- Platform: Windows, Mac, Linux
+- Platform: Mac, Windows, Linux
 
 (2026-07-10) [boss-zhipin-scraper](2026-07-10-boss-zhipin-scraper.md)
 - 一个用于爬取 Boss 直聘职位信息的 Python 爬虫工具，支持关键词搜索与分页抓取，输出结构化数据
@@ -197,7 +197,7 @@
 - 一个轻量级的任务管理工具，帮助用户高效跟踪待办事项并保持专注
 - Tags: Task Management, Open Source, Minimal, Offline-first
 - Categories: System & Automation
-- Platform: Windows, Mac, Linux
+- Platform: Mac, Windows, Linux
 
 (2026-07-07) [hermex](2026-07-07-hermex.md)
 - 一个用于控制自托管 Hermes AI agent 的原生 iPhone 客户端，支持聊天、文件浏览、任务管理等核心功能，强调隐私和免费

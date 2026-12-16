@@ -3,7 +3,7 @@
 - Added: 2026-03-26 02:15:33
 - Tags: E-commerce Monitoring, AI-Powered, Web Scraping, Real-Time Monitoring, Task Automation
 - Categories: Developer Tools, System & Automation, Data & Analytics
-- Platform: Web, Docker, Browser Extension
+- Platform: Web, Browser Extension, Docker
 
 ## TL;DR
 基于 Playwright 和 AI 的闲鱼多任务实时监控工具，帮助用户从海量商品中找到心仪产品

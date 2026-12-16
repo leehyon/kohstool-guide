@@ -39,13 +39,13 @@
 - 自托管的数字图书馆与阅读服务器，支持 EPUB、PDF、漫画及图片格式，内置多模式阅读器、OPDS、元数据管理与用户权限控制，注重隐私与速度。开源免费，可快速部署与共享。
 - Tags: Self-hosted, Open Source, E-book Reader, Manga Reader, OPDS
 - Categories: Reading & Information
-- Platform: Windows, Linux, Mac, Web
+- Platform: Mac, Windows, Linux, Web
 
 (2026-08-18) [Anx Reader](2026-08-18-anx-reader.md)
 - 一款为书虫打造的现代电子书阅读器，支持 EPUB/MOBI/AZW3 等多种格式，集成 AI 辅助阅读、笔记管理、阅读统计与跨平台同步，提供专注纯粹的阅读体验
 - Tags: E-book Reader, AI Assistant, Cross-platform, Open Source, Note-taking
 - Categories: Knowledge Management, Reading & Information
-- Platform: iOS, macOS, Windows, Android
+- Platform: Mac, Windows, iOS, Android
 
 (2026-08-17) [CertMate](2026-08-17-certmate.md)
 - 自托管 TLS 证书管理系统，支持 29+ DNS 提供商自动签发与续期，具备可审计、防篡改的日志链，提供 Web UI、REST API、CLI 与 MCP 集成，密钥永不离场
@@ -69,7 +69,7 @@
 - 开源跨平台 Linux 服务器管理桌面面板，通过本地 SSH 操作实现服务器零安装零残留，以轻量级原生客户端替代传统 Web 面板，降低安全风险
 - Tags: Linux, Open Source, Free, SSH, VPS
 - Categories: Developer Tools, System & Automation, Security & Privacy
-- Platform: Windows, macOS, Linux
+- Platform: Mac, Windows, Linux
 
 (2026-08-12) [llama.app](2026-08-12-llama.app.md)
 - 本地运行开源大语言模型的命令行工具，支持多种硬件与模型，无需 API Key 和网络连接，所有数据留在电脑上，强调隐私与自主权

@@ -52,13 +52,13 @@
 - 一款系统进程追踪工具，通过交互式终端界面展示进程的启动原因和依赖关系
 - Tags: Process Monitoring, System Diagnostics, CLI Tool, Cross-platform, Open Source
 - Categories: Developer Tools, System & Automation
-- Platform: Linux, Mac, Windows, FreeBSD
+- Platform: Mac, Windows, Linux, FreeBSD
 
 (2026-03-26) [ai-goofish-monitor](2026-03-26-ai-goofish-monitor.md)
 - 基于 Playwright 和 AI 的闲鱼多任务实时监控工具，帮助用户从海量商品中找到心仪产品
 - Tags: E-commerce Monitoring, AI-Powered, Web Scraping, Real-Time Monitoring, Task Automation
 - Categories: Developer Tools, System & Automation, Data & Analytics
-- Platform: Web, Docker, Browser Extension
+- Platform: Web, Browser Extension, Docker
 
 (2026-03-26) [nanobrew](2026-03-26-nanobrew.md)
 - 一款专为 macOS 设计的极速软件包管理器，使用 Zig 语言编写，比 Homebrew 快达 7000 倍
@@ -118,15 +118,15 @@
 - 一个智能且用户友好的命令行 shell，适用于 Linux 和 macOS，提供友好的语法和自动建议功能
 - Tags: Command Line, Shell, Scripting, Terminal, Cross-platform
 - Categories: Developer Tools, System & Automation
-- Platform: Mac, Linux, Windows, BSD
+- Platform: Mac, Windows, Linux, BSD
 
 (2026-03-19) [ActivityWatch](2026-03-19-activitywatch.md)
 - 一款免费开源的时间追踪工具，自动记录你在设备上花费的时间，保护隐私且跨平台支持
 - Tags: Time Tracking, Open Source, Privacy First, Cross Platform, Productivity
 - Categories: Developer Tools, Data & Analytics
-- Platform: Windows, Mac, Linux, Android, Web, Browser Extension
+- Platform: Mac, Windows, Linux, Android, Web, Browser Extension
 
-(2026-03-19) [fresh](2026-03-19-fresh.md)
+(2026-03-19) [Deno Fresh](2026-03-19-deno-fresh.md)
 - 一个现代化的 Web 框架，专注于速度、可靠性和简单性，支持零运行时开销和岛屿式客户端水合
 - Tags: Web Framework, TypeScript, Deno, Preact, Zero Runtime
 - Categories: Developer Tools
@@ -135,7 +135,7 @@
 - 一个用于精炼高质量数据集和可视化 AI 模型的开源平台
 - Tags: Computer Vision, Data Annotation, Model Evaluation, Open Source, Dataset Management
 - Categories: Developer Tools, Media & Creativity, Data & Analytics
-- Platform: Windows, Linux, Mac, Web
+- Platform: Mac, Windows, Linux, Web
 
 (2026-03-19) [git-cz](2026-03-19-git-cz.md)
 - 一个轻量级的 Git 提交信息生成工具，支持语义化提交和自定义配置
@@ -170,7 +170,7 @@
 - 一款跨平台 RSS 阅读器，利用 AI 技术提供文章摘要、翻译和智能内容发现功能
 - Tags: RSS Reader, AI-Powered, Privacy-Focused, Open Source, Cross-Platform
 - Categories: Reading & Information, Developer Tools
-- Platform: Windows, Mac, Linux
+- Platform: Mac, Windows, Linux
 
 (2026-03-18) [winscp](2026-03-18-winscp.md)
 - 一款免费的 Windows 文件管理器 支持 SFTP FTP FTPS SCP S3 WebDAV 等协议
@@ -212,7 +212,7 @@
 - 一款基于 restic 的自动化备份工具，专为自托管服务器设计，提供简单直观的备份管理界面
 - Tags: Backup Automation, Self-hosted, Data Protection, Restic, Open Source
 - Categories: Developer Tools, File Management, System & Automation
-- Platform: Linux, Mac, Windows, Web, Docker
+- Platform: Mac, Windows, Linux, Web, Docker
 
 (2026-03-18) [NoteDiscovery](2026-03-18-notediscovery.md)
 - 一款轻量级自托管笔记应用，提供隐私保护、快速搜索和 AI 集成功能
@@ -224,7 +224,7 @@
 - 一款注重简洁易用的开源个人笔记与文档平台 支持多平台部署和丰富的功能扩展
 - Tags: Note-taking, Open Source, Self-hosted, Knowledge Management, Markdown
 - Categories: Knowledge Management, Text Input & Writing, Developer Tools
-- Platform: Windows, Linux, Mac, Web
+- Platform: Mac, Windows, Linux, Web
 
 (2026-03-18) [MediaManager](2026-03-18-mediamanager.md)
 - 一个现代自托管媒体管理系统，用于统一管理电视和电影收藏
@@ -254,7 +254,7 @@
 - 一款基于终端的 Apple Silicon 监控工具，实时显示 CPU、GPU、内存等系统指标
 - Tags: System Monitoring, Apple Silicon, Terminal, Performance, Real-time
 - Categories: Developer Tools, System & Automation
-- Platform: macOS
+- Platform: Mac
 
 (2026-03-17) [neko-master](2026-03-17-neko-master.md)
 - 一个现代优雅的网络流量可视化分析仪表板，支持实时监控与多网关管理
@@ -284,7 +284,7 @@
 - 一款基于 Markdown 的个人知识管理工具 支持双向链接和知识图谱构建
 - Tags: Note-taking, Knowledge Graph, Markdown, Privacy-focused, Cross-platform
 - Categories: Knowledge Management, Reading & Information, Text Input & Writing
-- Platform: Windows, Mac, Linux, iOS, Android, Web
+- Platform: Mac, Windows, Linux, iOS, Android, Web
 
 (2026-03-13) [ruler](2026-03-13-ruler.md)
 - Ruler 是一个集中管理 AI 编程助手指令的工具，为多个 AI 编码代理提供统一的规则源
@@ -296,7 +296,7 @@
 - 一个简约的在线天气时钟看板，支持天气、农历、日历和智能家居控制
 - Tags: Clock, Weather, Smart Home, PWA, Lunar Calendar
 - Categories: Reading & Information, System & Automation, Media & Creativity
-- Platform: Web, iOS, Android
+- Platform: iOS, Android, Web
 
 (2026-03-13) [Conductor](2026-03-13-conductor.md)
 - 在 Mac 上运行多个编码代理工具，并行处理代码任务并自动管理 git 工作树
@@ -319,13 +319,13 @@
 - 一款开源跨平台文本扩展工具 可通过关键词替换提高输入效率 支持脚本和表单功能
 - Tags: Text Expansion, Open Source, Productivity, Cross-platform, Automation
 - Categories: Text Input & Writing, Developer Tools, System & Automation
-- Platform: Windows, Linux, Mac
+- Platform: Mac, Windows, Linux
 
 (2026-03-10) [Zed](2026-03-10-zed.md)
 - 一款用 Rust 编写的高性能代码编辑器，支持 AI 协作与团队实时协作
 - Tags: Code Editor, AI Integration, Collaboration, Rust, Fast
 - Categories: Text Input & Writing, Developer Tools, Communication
-- Platform: Mac, Linux, Windows
+- Platform: Mac, Windows, Linux
 
 (2026-03-10) [Gemini CLI](2026-03-10-gemini-cli.md)
 - 一个 AI 驱动的命令行工具，用于构建、调试和部署应用程序
@@ -414,7 +414,7 @@
 - 一款免费的截图工具 可将截图固定在屏幕上 并支持丰富的标注和编辑功能
 - Tags: Screenshot, Annotation, Floating Window, Productivity, Cross-platform
 - Categories: Developer Tools, System & Automation, Media & Creativity
-- Platform: Windows, Mac, Linux
+- Platform: Mac, Windows, Linux
 
 (2026-03-09) [markmap](2026-03-09-markmap.md)
 - 一款将 Markdown 文档转换为交互式思维导图的工具，支持实时预览和自定义样式
@@ -456,7 +456,7 @@
 - 一个用 Rust 编写的现代化终端文本编辑器，支持多光标操作和语法感知功能
 - Tags: Terminal Editor, Multi-Cursor, Syntax-Aware, Rust, Modal Editor
 - Categories: Text Input & Writing, Developer Tools
-- Platform: Linux, Mac, Windows
+- Platform: Mac, Windows, Linux
 
 (2026-03-05) [Logseq](2026-03-05-logseq.md)
 - 一款隐私优先的开源知识管理工具，通过双向链接连接笔记，提升理解能力
@@ -468,19 +468,19 @@
 - 一个异步文件管理器，支持图像预览和代码高亮，充分利用多核 CPU 资源
 - Tags: File Manager, Terminal, Async, Image Preview, Code Highlighting
 - Categories: Developer Tools, File Management, System & Automation
-- Platform: Mac, Linux, Windows
+- Platform: Mac, Windows, Linux
 
 (2026-03-05) [tere](2026-03-05-tere.md)
 - 一款类似 Ranger 的终端文件管理器，但拥有类似 Vim 的快捷键
 - Tags: Terminal File Manager, Vim-like, Keyboard Navigation, Lightweight, Developer Tool
 - Categories: Developer Tools, File Management, System & Automation
-- Platform: Linux, Mac, Windows
+- Platform: Mac, Windows, Linux
 
 (2026-03-05) [PicGo](2026-03-05-picgo.md)
 - 一款图片上传工具 支持一键上传 自动复制分享链接 提升创作效率
 - Tags: Image Uploader, Cross-platform, Plugin System, Auto-Copy Links, Developer Tool
 - Categories: Developer Tools, File Management, Media & Creativity
-- Platform: Windows, Mac, Linux, Browser Extension
+- Platform: Mac, Windows, Linux, Browser Extension
 
 (2026-03-05) [Starship](2026-03-05-starship.md)
 - 一个跨 Shell 的提示符工具，提供快速、可高度定制化的终端体验
