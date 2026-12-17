@@ -1,5 +1,11 @@
 # 2026-12 Tool Guide Index
 
+(2026-12-17) [MarkerOn](2026-12-17-markeron.md)
+- 轻量屏幕标注工具，可在任意应用上方绘制、截图钉图与最高 8 倍屏幕放大，支持穿透点击，免费开源，仅约 1.5 MB
+- Tags: Screen Annotation, Screen Zoom, Screenshot, Free, Open Source
+- Categories: System & Automation, Media & Creativity
+- Platform: Windows, Mac
+
 (2026-12-17) [Cowart](2026-12-17-cowart.md)
 - 把 prompt、参考图与生成结果放进同一张无限画布，用 Codex 生成 AI 图片、可运行 HTML 与多页 Slides，并可在图上画箭头标注继续修改
 - Tags: Infinite Canvas, AI Image Generation, AI Slides, Annotation Editing, HTML Generation

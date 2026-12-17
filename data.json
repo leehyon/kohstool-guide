@@ -7862,5 +7862,36 @@
       "需要保留创作上下文的人，把参考素材、旧版本与空间关系长期放在一起",
       "团队做视觉或网页方案评审时，把多份成果铺在同一画布上对照与重排"
     ]
+  },
+  {
+    "month": "202612",
+    "name": "MarkerOn",
+    "url": "https://markeron.cn/",
+    "timestamp": 1797470510,
+    "tags": [
+      "Screen Annotation",
+      "Screen Zoom",
+      "Screenshot",
+      "Free",
+      "Open Source"
+    ],
+    "categories": [
+      "System & Automation",
+      "Media & Creativity"
+    ],
+    "Platform": [
+      "Windows",
+      "Mac"
+    ],
+    "tldr": "轻量屏幕标注工具，可在任意应用上方绘制、截图钉图与最高 8 倍屏幕放大，支持穿透点击，免费开源，仅约 1.5 MB",
+    "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-17-markeron.md",
+    "scenarios": [
+      "在线教学时在课件上圈画重点并用白板推导公式",
+      "产品演示时用箭头指向按钮并保持标注继续操作",
+      "会议共享屏幕时用激光笔指示并钉图对照",
+      "录屏时放大设置界面、给步骤编号并遮挡敏感信息",
+      "截取屏幕区域后钉在窗口最上层作参考",
+      "阅读密集代码或小字文档时放大细节"
+    ]
   }
 ]
