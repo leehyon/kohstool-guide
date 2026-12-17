@@ -1,5 +1,11 @@
 # 2026-12 Tool Guide Index
 
+(2026-12-17) [drawio-skill](2026-12-17-drawio-skill.md)
+- 把自然语言、代码、IaC 与 Schema 转成可编辑且经过自检的 draw.io 架构图，并支持增量同步、多视图投影与 CI 架构校验
+- Tags: Diagram Generation, Agent Skill, CLI, Architecture Diagrams, Mermaid
+- Categories: Developer Tools, System & Automation, Media & Creativity
+- Platform: Mac, Windows, Linux, CLI, Node.js
+
 (2026-12-17) [MarkerOn](2026-12-17-markeron.md)
 - 轻量屏幕标注工具，可在任意应用上方绘制、截图钉图与最高 8 倍屏幕放大，支持穿透点击，免费开源，仅约 1.5 MB
 - Tags: Screen Annotation, Screen Zoom, Screenshot, Free, Open Source

@@ -7893,5 +7893,41 @@
       "截取屏幕区域后钉在窗口最上层作参考",
       "阅读密集代码或小字文档时放大细节"
     ]
+  },
+  {
+    "month": "202612",
+    "name": "drawio-skill",
+    "url": "https://github.com/Agents365-ai/drawio-skill",
+    "timestamp": 1797470660,
+    "tags": [
+      "Diagram Generation",
+      "Agent Skill",
+      "CLI",
+      "Architecture Diagrams",
+      "Mermaid"
+    ],
+    "categories": [
+      "Developer Tools",
+      "System & Automation",
+      "Media & Creativity"
+    ],
+    "Platform": [
+      "Mac",
+      "Windows",
+      "Linux",
+      "CLI",
+      "Node.js"
+    ],
+    "tldr": "把自然语言、代码、IaC 与 Schema 转成可编辑且经过自检的 draw.io 架构图，并支持增量同步、多视图投影与 CI 架构校验",
+    "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-17-drawio-skill.md",
+    "scenarios": [
+      "用一句话描述系统架构，自动规划布局并生成可编辑的 .drawio 文件",
+      "把 Terraform、Kubernetes、docker-compose 配置或线上快照画成带官方云图标的架构图",
+      "将 Python/JS/Go/Rust 代码的依赖图与类继承关系可视化",
+      "把 SQL DDL、OpenAPI、AsyncAPI、Protobuf、GraphQL 转成 ER 图或接口、事件架构图",
+      "把手绘白板照片或旧截图反推为可编辑的图形文件",
+      "在 CI 中用架构规则测试拦截循环依赖、越权访问与孤立节点，并渲染 PR 可视化差异",
+      "把同一模型投影成高管视图、部署视图、安全视图，导出为交互式 HTML、PPTX 或 Mermaid"
+    ]
   }
 ]
