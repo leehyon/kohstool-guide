@@ -7832,5 +7832,35 @@
       "扫描已卸载应用遗留的孤立文件并安全清理",
       "浏览磁盘目录、显示隐藏文件，并从当前目录一键打开终端"
     ]
+  },
+  {
+    "month": "202612",
+    "name": "Cowart",
+    "url": "https://cowart.jiqiren.ai/",
+    "timestamp": 1797470005,
+    "tags": [
+      "Infinite Canvas",
+      "AI Image Generation",
+      "AI Slides",
+      "Annotation Editing",
+      "HTML Generation"
+    ],
+    "categories": [
+      "Developer Tools",
+      "Media & Creativity"
+    ],
+    "Platform": [
+      "Web"
+    ],
+    "tldr": "把 prompt、参考图与生成结果放进同一张无限画布，用 Codex 生成 AI 图片、可运行 HTML 与多页 Slides，并可在图上画箭头标注继续修改",
+    "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-17-cowart.md",
+    "scenarios": [
+      "生成社媒配图、活动视觉或产品图片，并把多个版本并排比较",
+      "在已生成的图片上圈出局部、画箭头并写说明，按标注继续迭代",
+      "输入 prompt 与参考图生成可运行的单文件 HTML，并嵌入画布直接改字",
+      "按指定页数生成 16:9 演示页面，使用缩略图预览并全屏播放",
+      "需要保留创作上下文的人，把参考素材、旧版本与空间关系长期放在一起",
+      "团队做视觉或网页方案评审时，把多份成果铺在同一画布上对照与重排"
+    ]
   }
 ]

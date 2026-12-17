@@ -1,5 +1,11 @@
 # 2026-12 Tool Guide Index
 
+(2026-12-17) [Cowart](2026-12-17-cowart.md)
+- 把 prompt、参考图与生成结果放进同一张无限画布，用 Codex 生成 AI 图片、可运行 HTML 与多页 Slides，并可在图上画箭头标注继续修改
+- Tags: Infinite Canvas, AI Image Generation, AI Slides, Annotation Editing, HTML Generation
+- Categories: Developer Tools, Media & Creativity
+- Platform: Web
+
 (2026-12-16) [MacOptimizer](2026-12-16-macoptimizer.md)
 - 面向 macOS 13+ 的开源系统优化工具，以 SwiftUI 构建八大模块：系统监控、应用卸载与残留清理、垃圾清理、启动项管理、大文件查找、废纸篓管理、深度清理与文件浏览
 - Tags: macOS, System Optimization, Disk Cleanup, App Uninstaller, Open Source

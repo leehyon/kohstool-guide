@@ -1,6 +1,7 @@
 # Tool Guide
 自动读取 [kohstool](https://github.com/leehyon/kohstool) 仓库中的工具链接，通过 Jina Reader 获取网页文本内容，再借助 AI 生成总结。
 
+- [Cowart](202612/2026-12-17-cowart.md) - 把 prompt、参考图与生成结果放进同一张无限画布，用 Codex 生成 AI 图片、可运行 HTML 与多页 Slides，并可在图上画箭头标注继续修改
 - [MacOptimizer](202612/2026-12-16-macoptimizer.md) - 面向 macOS 13+ 的开源系统优化工具，以 SwiftUI 构建八大模块：系统监控、应用卸载与残留清理、垃圾清理、启动项管理、大文件查找、废纸篓管理、深度清理与文件浏览
 - [anarlog](202612/2026-12-16-anarlog.md) - 开源本地优先的会议 AI 记事本，直接采集设备音频、无需机器人入会，笔记存于本地 SQLite，支持自带密钥与本地模型
 - [xleak](202612/2026-12-16-xleak.md) - 在终端中快速查看与导出 Excel 电子表格的交互式 TUI 工具，支持全文搜索、公式显示、懒加载与 CSV/JSON 导出
@@ -255,7 +256,7 @@
 
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (10 entries)
+- [2026-12](202612/monthly-index.md) (11 entries)
 - [2026-11](202611/monthly-index.md) (9 entries)
 - [2026-10](202610/monthly-index.md) (9 entries)
 - [2026-09](202609/monthly-index.md) (8 entries)
