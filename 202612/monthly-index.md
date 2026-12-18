@@ -1,5 +1,11 @@
 # 2026-12 Tool Guide Index
 
+(2026-12-18) [Portable Markdown](2026-12-18-portable-markdown.md)
+- 用 Markdown 语法写作却能固定分页排版，内嵌字体与图片，支持表格公式、表单和批注，可导出带标签的 PDF
+- Tags: Markdown, Fixed Layout, Document Format, Open Source, PDF Export
+- Categories: Text Input & Writing, Developer Tools
+- Platform: Web, CLI, Mac, Windows, Linux
+
 (2026-12-17) [drawio-skill](2026-12-17-drawio-skill.md)
 - 把自然语言、代码、IaC 与 Schema 转成可编辑且经过自检的 draw.io 架构图，并支持增量同步、多视图投影与 CI 架构校验
 - Tags: Diagram Generation, Agent Skill, CLI, Architecture Diagrams, Mermaid

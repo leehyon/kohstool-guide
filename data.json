@@ -7929,5 +7929,39 @@
       "在 CI 中用架构规则测试拦截循环依赖、越权访问与孤立节点，并渲染 PR 可视化差异",
       "把同一模型投影成高管视图、部署视图、安全视图，导出为交互式 HTML、PPTX 或 Mermaid"
     ]
+  },
+  {
+    "month": "202612",
+    "name": "Portable Markdown",
+    "url": "https://portablemarkdown.com/",
+    "timestamp": 1797558094,
+    "tags": [
+      "Markdown",
+      "Fixed Layout",
+      "Document Format",
+      "Open Source",
+      "PDF Export"
+    ],
+    "categories": [
+      "Text Input & Writing",
+      "Developer Tools"
+    ],
+    "Platform": [
+      "Web",
+      "CLI",
+      "Mac",
+      "Windows",
+      "Linux"
+    ],
+    "tldr": "用 Markdown 语法写作却能固定分页排版，内嵌字体与图片，支持表格公式、表单和批注，可导出带标签的 PDF",
+    "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-18-portable-markdown.md",
+    "scenarios": [
+      "撰写需要精确到页码与行号的合同、发票和法律文书",
+      "生成在不同设备上排版一致、可复现的报表与样张",
+      "在文档中嵌入可填写表单并记录用户答案",
+      "导出带阅读顺序标签、适合屏幕阅读器的 PDF",
+      "在浏览器本地打开、编辑与预览 .pmd 文件，不上传数据",
+      "用命令行批量把 Markdown 转换为固定版式文档、SVG 或 JSON"
+    ]
   }
 ]

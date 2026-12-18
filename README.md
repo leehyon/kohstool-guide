@@ -1,6 +1,7 @@
 # Tool Guide
 自动读取 [kohstool](https://github.com/leehyon/kohstool) 仓库中的工具链接，通过 Jina Reader 获取网页文本内容，再借助 AI 生成总结。
 
+- [Portable Markdown](202612/2026-12-18-portable-markdown.md) - 用 Markdown 语法写作却能固定分页排版，内嵌字体与图片，支持表格公式、表单和批注，可导出带标签的 PDF
 - [drawio-skill](202612/2026-12-17-drawio-skill.md) - 把自然语言、代码、IaC 与 Schema 转成可编辑且经过自检的 draw.io 架构图，并支持增量同步、多视图投影与 CI 架构校验
 - [MarkerOn](202612/2026-12-17-markeron.md) - 轻量屏幕标注工具，可在任意应用上方绘制、截图钉图与最高 8 倍屏幕放大，支持穿透点击，免费开源，仅约 1.5 MB
 - [Cowart](202612/2026-12-17-cowart.md) - 把 prompt、参考图与生成结果放进同一张无限画布，用 Codex 生成 AI 图片、可运行 HTML 与多页 Slides，并可在图上画箭头标注继续修改
@@ -258,7 +259,7 @@
 
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (13 entries)
+- [2026-12](202612/monthly-index.md) (14 entries)
 - [2026-11](202611/monthly-index.md) (9 entries)
 - [2026-10](202610/monthly-index.md) (9 entries)
 - [2026-09](202609/monthly-index.md) (8 entries)
