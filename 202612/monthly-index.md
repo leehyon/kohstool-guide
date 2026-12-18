@@ -1,5 +1,11 @@
 # 2026-12 Tool Guide Index
 
+(2026-12-18) [Shortcast](2026-12-18-shortcast.md)
+- 把长视频在Mac本地自动切成竖屏短片，生成三平台文案并排期发布
+- Tags: Video Editing, On-device AI, Open Source, Short Video, Auto Captioning
+- Categories: Text Input & Writing, System & Automation, Media & Creativity
+- Platform: Mac
+
 (2026-12-18) [Portable Markdown](2026-12-18-portable-markdown.md)
 - 用 Markdown 语法写作却能固定分页排版，内嵌字体与图片，支持表格公式、表单和批注，可导出带标签的 PDF
 - Tags: Markdown, Fixed Layout, Document Format, Open Source, PDF Export

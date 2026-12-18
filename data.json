@@ -7963,5 +7963,36 @@
       "在浏览器本地打开、编辑与预览 .pmd 文件，不上传数据",
       "用命令行批量把 Markdown 转换为固定版式文档、SVG 或 JSON"
     ]
+  },
+  {
+    "month": "202612",
+    "name": "Shortcast",
+    "url": "https://github.com/mutonby/shortcast",
+    "timestamp": 1797564836,
+    "tags": [
+      "Video Editing",
+      "On-device AI",
+      "Open Source",
+      "Short Video",
+      "Auto Captioning"
+    ],
+    "categories": [
+      "Text Input & Writing",
+      "System & Automation",
+      "Media & Creativity"
+    ],
+    "Platform": [
+      "Mac"
+    ],
+    "tldr": "把长视频在Mac本地自动切成竖屏短片，生成三平台文案并排期发布",
+    "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-18-shortcast.md",
+    "scenarios": [
+      "从播客或访谈长视频中自动剪出多条爆款短片",
+      "把直播录像快速拆解成可发布的竖屏内容",
+      "为已有的竖屏短视频自动撰写TikTok、Reels、YouTube文案",
+      "一次审核后把多条短片按每天一条排期发布",
+      "对隐私敏感、不便上传云端的素材做本地剪辑与字幕处理",
+      "用样例文案训练模型匹配个人写作风格"
+    ]
   }
 ]
