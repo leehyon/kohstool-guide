@@ -1,6 +1,7 @@
 # Tool Guide
 自动读取 [kohstool](https://github.com/leehyon/kohstool) 仓库中的工具链接，通过 Jina Reader 获取网页文本内容，再借助 AI 生成总结。
 
+- [Token Tracker](202612/2026-12-18-token-tracker.md) - 本地优先的开源仪表盘，自动聚合 49 款 AI 编程工具的 token 用量与成本，无需账号，提示词与代码不会上传
 - [Shortcast](202612/2026-12-18-shortcast.md) - 把长视频在Mac本地自动切成竖屏短片，生成三平台文案并排期发布
 - [Portable Markdown](202612/2026-12-18-portable-markdown.md) - 用 Markdown 语法写作却能固定分页排版，内嵌字体与图片，支持表格公式、表单和批注，可导出带标签的 PDF
 - [drawio-skill](202612/2026-12-17-drawio-skill.md) - 把自然语言、代码、IaC 与 Schema 转成可编辑且经过自检的 draw.io 架构图，并支持增量同步、多视图投影与 CI 架构校验
@@ -260,7 +261,7 @@
 
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (15 entries)
+- [2026-12](202612/monthly-index.md) (16 entries)
 - [2026-11](202611/monthly-index.md) (9 entries)
 - [2026-10](202610/monthly-index.md) (9 entries)
 - [2026-09](202609/monthly-index.md) (8 entries)

@@ -1,5 +1,11 @@
 # 2026-12 Tool Guide Index
 
+(2026-12-18) [Token Tracker](2026-12-18-token-tracker.md)
+- 本地优先的开源仪表盘，自动聚合 49 款 AI 编程工具的 token 用量与成本，无需账号，提示词与代码不会上传
+- Tags: AI Cost Tracking, Token Usage, Open Source, Local-First, Dashboard
+- Categories: Developer Tools, System & Automation, Data & Analytics
+- Platform: Mac, Windows, Linux, Node.js, Web, CLI
+
 (2026-12-18) [Shortcast](2026-12-18-shortcast.md)
 - 把长视频在Mac本地自动切成竖屏短片，生成三平台文案并排期发布
 - Tags: Video Editing, On-device AI, Open Source, Short Video, Auto Captioning
