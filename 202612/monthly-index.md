@@ -1,5 +1,11 @@
 # 2026-12 Tool Guide Index
 
+(2026-12-25) [Say Sans](2026-12-25-say-sans.md)
+- 用彩色字体在英文单词上叠加读音提示，标出隐藏音、不发音字母与重音，帮助看清发音
+- Tags: Typography, English Learning, Font, Pronunciation, Free
+- Categories: Reading & Information, Text Input & Writing, Developer Tools
+- Platform: Mac, Windows, Web
+
 (2026-12-18) [Token Tracker](2026-12-18-token-tracker.md)
 - 本地优先的开源仪表盘，自动聚合 49 款 AI 编程工具的 token 用量与成本，无需账号，提示词与代码不会上传
 - Tags: AI Cost Tracking, Token Usage, Open Source, Local-First, Dashboard

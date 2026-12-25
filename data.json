@@ -8031,5 +8031,38 @@
       "离线查看 GitHub 风格热力图与日 / 周 / 月趋势",
       "通过桌面宠物、小组件或菜单栏常驻查看实时用量"
     ]
+  },
+  {
+    "month": "202612",
+    "name": "Say Sans",
+    "url": "https://adam.am/saysans/",
+    "timestamp": 1798167382,
+    "tags": [
+      "Typography",
+      "English Learning",
+      "Font",
+      "Pronunciation",
+      "Free"
+    ],
+    "categories": [
+      "Reading & Information",
+      "Text Input & Writing",
+      "Developer Tools"
+    ],
+    "Platform": [
+      "Mac",
+      "Windows",
+      "Web"
+    ],
+    "tldr": "用彩色字体在英文单词上叠加读音提示，标出隐藏音、不发音字母与重音，帮助看清发音",
+    "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-25-say-sans.md",
+    "scenarios": [
+      "英语学习者快速查看生词的读音提示",
+      "在网页中嵌入字体，为英文内容自动注音",
+      "教师制作发音标注的讲义或教学材料",
+      "朗读稿与台词的重音、静音字母校对",
+      "阅读时按需调节提示强度，逐步减少辅助",
+      "为儿童或初学者设计低门槛的英文阅读页面"
+    ]
   }
 ]
