@@ -1,6 +1,7 @@
 # Tool Guide
 自动读取 [kohstool](https://github.com/leehyon/kohstool) 仓库中的工具链接，通过 Jina Reader 获取网页文本内容，再借助 AI 生成总结。
 
+- [buzz](202612/2026-12-29-buzz.md) - 在本地离线转写和翻译音频视频，基于 OpenAI Whisper，支持实时录音转写、说话人识别与字幕导出
 - [faster-whisper](202612/2026-12-29-faster-whisper.md) - 基于 CTranslate2 的 Whisper 语音转写实现，最高提速 4 倍且更省内存，支持 CPU/GPU、8 位量化与批量推理
 - [Say Sans](202612/2026-12-25-say-sans.md) - 用彩色字体在英文单词上叠加读音提示，标出隐藏音、不发音字母与重音，帮助看清发音
 - [Token Tracker](202612/2026-12-18-token-tracker.md) - 本地优先的开源仪表盘，自动聚合 49 款 AI 编程工具的 token 用量与成本，无需账号，提示词与代码不会上传
@@ -263,7 +264,7 @@
 
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (18 entries)
+- [2026-12](202612/monthly-index.md) (19 entries)
 - [2026-11](202611/monthly-index.md) (9 entries)
 - [2026-10](202610/monthly-index.md) (9 entries)
 - [2026-09](202609/monthly-index.md) (8 entries)

@@ -8097,5 +8097,40 @@
       "配合说话人分离生成会议纪要",
       "将转录结果导出为字幕或歌词文件"
     ]
+  },
+  {
+    "month": "202612",
+    "name": "buzz",
+    "url": "https://github.com/chidiwilliams/buzz",
+    "timestamp": 1798507873,
+    "tags": [
+      "Transcription",
+      "Translation",
+      "Offline",
+      "Subtitles",
+      "Open Source"
+    ],
+    "categories": [
+      "Text Input & Writing",
+      "System & Automation",
+      "Media & Creativity"
+    ],
+    "Platform": [
+      "Mac",
+      "Windows",
+      "Linux",
+      "CLI"
+    ],
+    "tldr": "在本地离线转写和翻译音频视频，基于 OpenAI Whisper，支持实时录音转写、说话人识别与字幕导出",
+    "guide_markdown": "https://github.com/leehyon/kohstool-guide/blob/main/202612/2026-12-29-buzz.md",
+    "scenarios": [
+      "把会议录音转成可搜索的文字稿",
+      "为视频批量生成 SRT 或 VTT 字幕",
+      "将 YouTube 链接的音频转写为文本",
+      "现场演讲或活动时实时上屏字幕",
+      "通过命令行批量自动化转写文件夹里的新音频",
+      "对嘈杂录音先做语音分离再转写以提高准确率",
+      "在插件中自动生成转写内容的 AI 摘要"
+    ]
   }
 ]

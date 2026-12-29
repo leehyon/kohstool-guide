@@ -1,5 +1,11 @@
 # 2026-12 Tool Guide Index
 
+(2026-12-29) [buzz](2026-12-29-buzz.md)
+- 在本地离线转写和翻译音频视频，基于 OpenAI Whisper，支持实时录音转写、说话人识别与字幕导出
+- Tags: Transcription, Translation, Offline, Subtitles, Open Source
+- Categories: Text Input & Writing, System & Automation, Media & Creativity
+- Platform: Mac, Windows, Linux, CLI
+
 (2026-12-29) [faster-whisper](2026-12-29-faster-whisper.md)
 - 基于 CTranslate2 的 Whisper 语音转写实现，最高提速 4 倍且更省内存，支持 CPU/GPU、8 位量化与批量推理
 - Tags: Speech-to-Text, Whisper, CTranslate2, GPU Acceleration, Python Library
