@@ -1,5 +1,11 @@
 # 2026-12 Tool Guide Index
 
+(2026-12-29) [faster-whisper](2026-12-29-faster-whisper.md)
+- 基于 CTranslate2 的 Whisper 语音转写实现，最高提速 4 倍且更省内存，支持 CPU/GPU、8 位量化与批量推理
+- Tags: Speech-to-Text, Whisper, CTranslate2, GPU Acceleration, Python Library
+- Categories: Developer Tools, Media & Creativity
+- Platform: Linux, Windows, Mac, Docker
+
 (2026-12-25) [Say Sans](2026-12-25-say-sans.md)
 - 用彩色字体在英文单词上叠加读音提示，标出隐藏音、不发音字母与重音，帮助看清发音
 - Tags: Typography, English Learning, Font, Pronunciation, Free
